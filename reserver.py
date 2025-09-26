@@ -252,21 +252,23 @@ if __name__ == '__main__':
     if len(sys.argv) == 1:
         print("Please enter the json file")
         sys.exit(1)
-    
-    with open(sys.argv[1], 'r') as f:
+    with open(sys.argv[1], 'r', encoding='utf-8') as f:
         info = json.load(f)
     
     logging.basicConfig(
-        filename=f"./{datetime.now().strftime("%Y-%m-%d_%H:%M:%S")}.log"
+        filename=f"./{datetime.now().strftime('%Y-%m-%d_%H%M%S')}.log"
         , level=logging.INFO
         , format='%(asctime)s: %(message)s'
         , datefmt='%y%m%d-%H:%M:%S'
+        , encoding='utf-8'
+        , filemode='w'
     )
     
     for k, v in info.items():
-        for kk, vv in v:
-            logging.info(f"{k} : {kk} - {vv}")
+        for kk, vv in v.items():
+            logging.info(f"[{k}] : {kk} - {vv}")
     
+    ret = False
     while ret is not True:
         if is_time_in_window(info['opt']['StartTime'], info['opt']['EndTime']) == False:
         # if is_time_in_window("01:00", "17:00") == False:
