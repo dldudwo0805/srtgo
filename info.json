@@ -1,0 +1,27 @@
+{
+  "Train": {
+    "dep": "용산",
+    "dst": "순천",
+    "date": "20251005",
+    "time": "080000"
+  },
+  "Account": {
+    "id": "1170964077",
+    "pw": "dudwo8712!!"
+  },
+  "Passengers": {
+    "adult": 2,
+    "child": 0,
+    "senior": 0
+  },
+  "Payment": {
+    "number":"4221550027256956",
+    "password":"47",
+    "birthday":"920805",
+    "expire":"2711"
+  },
+    "opt":{
+    "StartTime":"01:00",
+    "EndTime":"05:00"
+  }
+}

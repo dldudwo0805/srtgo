@@ -17,7 +17,8 @@ import telegram
 import time
 import re
 
-from .ktx import (
+
+from ktx import (
     Korail,
     KorailError,
     ReserveOption,
@@ -29,7 +30,7 @@ from .ktx import (
     Disability4To6Passenger,
 )
 
-from .srt import (
+from srt import (
     SRT,
     SRTError,
     SRTNetFunnelError,
@@ -114,7 +115,7 @@ STATIONS = {
 }
 DEFAULT_STATIONS = {
     "SRT": ["수서", "대전", "동대구", "부산"],
-    "KTX": ["서울", "대전", "동대구", "부산"],
+    "KTX": ["서울", "대전", "동대구", "부산", "순천"],
 }
 
 # 예약 간격 (평균 간격 (초) = SHAPE * SCALE): gamma distribution (1.25 +/- 0.25 s)
